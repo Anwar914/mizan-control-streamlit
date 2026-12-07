@@ -7,7 +7,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 export default function Focus() {
   const [mins, setMins] = useState(25)
   const [end, setEnd] = useState<number | null>(null)
-  const [now, setNow] = useState(Date.now())
+  const [now, setNow] = useState(() => Date.now())
   useEffect(() => {
     if (!end) return
     const id = setInterval(() => setNow(Date.now()), 250)
