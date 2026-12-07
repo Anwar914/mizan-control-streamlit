@@ -12,4 +12,4 @@ Source material: control_arabic.zip supplied by project owner; static text extra
 
 Design: colors follow the control loop. Ink `#13262D` marks the reference (setpoint, primary actions), teal `#0C7C84` the measurement (temperature, progress), heat `#D4521C` only the actuation (u, heater). The paper is `#F3F5F4` with grid `#D9E1DF`. Headings use Reem Kufi and reading text Noto Naskh Arabic (Google Fonts, set in `.streamlit/config.toml`). The dashboard hero is a step-response curve that draws itself once and marks the learner's progress; it respects `prefers-reduced-motion`.
 
-React version (in progress): `web/` holds a React rewrite that runs in parallel with this Streamlit app and is published to GitHub Pages. See `web/README.md`.
+React version: `web/` holds a React rewrite (all pages) that runs in parallel with this Streamlit app and is published to GitHub Pages. See `web/README.md`.

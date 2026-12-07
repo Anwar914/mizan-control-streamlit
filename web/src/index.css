@@ -160,3 +160,17 @@
   .curve-path { animation: none; stroke-dashoffset: 0; }
   .curve-marker { animation: none; opacity: 1; }
 }
+
+/* Lesson typography: Naskh reading text, 70ch measure, simple tables. */
+.lesson-prose { max-width: 70ch; font-size: 17px; line-height: 2; }
+.lesson-prose h1, .lesson-prose h2 { font-size: 1.6rem; margin: 1.6em 0 .4em; }
+.lesson-prose h3, .lesson-prose h4 { font-size: 1.2rem; font-weight: 600; margin: 1.4em 0 .3em; }
+.lesson-prose p { margin: .5em 0; }
+.lesson-prose ul, .lesson-prose ol { padding-inline-start: 1.4em; margin: .5em 0; }
+.lesson-prose ul { list-style: disc; } .lesson-prose ol { list-style: decimal; }
+.lesson-prose hr { margin: 2em 0; border-color: var(--border); }
+.lesson-prose table { display: block; overflow-x: auto; border-collapse: collapse; margin: 1em 0; font-size: 15px; line-height: 1.7; }
+.lesson-prose th, .lesson-prose td { border-bottom: 1px solid var(--border); padding: .45em .8em; text-align: start; vertical-align: top; }
+.lesson-prose th { border-bottom: 2px solid var(--foreground); font-weight: 600; }
+.lesson-prose code { font-size: .9em; background: var(--muted); padding: .1em .35em; border-radius: 4px; }
+.lesson-prose strong, .lesson-prose b { font-weight: 600; }
